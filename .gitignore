@@ -1,0 +1,27 @@
+# Local Lab Data Directories
+data/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+.env/
+
+# Local Telemetry & Hardware Captured Data
+*.csv
+
+# Serialized Machine Learning Model Weights/Binaries
+*.pkl
+
+# Python Runtime & Execution Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit Local Configurations and Cache Files
+.streamlit/
+
+# Operating System Specific Artifacts
+.DS_Store
+Thumbs.db
+.idea/

@@ -1,0 +1,13 @@
+# Core Data Handling & Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning & Serialization
+scikit-learn>=1.2.0
+joblib>=1.3.0
+
+# Hardware Interface
+pyserial>=3.5
+
+# Interactive Web Interface & Deployment
+streamlit>=1.30.0
